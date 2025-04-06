@@ -56,3 +56,10 @@ x000 | AIN0 채널 선택
 <li data-start="446" data-end="511" class="">
 <p data-start="448" data-end="511" class=""><code data-start="448" data-end="454">0x40</code>: AIN0 채널 선택을 의미하는 <strong data-start="473" data-end="483">명령 바이트</strong><br data-start="483" data-end="486">
 → 주소가 아니라 <strong data-start="496" data-end="508">동작 지시 코드</strong>예요!</p></li></ul>
+
+
+
+서보모터
+
+![image](https://github.com/user-attachments/assets/3e98207b-f37a-495c-8fd4-e312647cf222)
+
