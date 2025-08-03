@@ -309,15 +309,15 @@ Repeats rapidly (kHz speed)
 A PWM controller (or microcontroller) takes steady DC voltage and creates a PWM signal using logic circuits or software.
 
 ✅ Devices that generate PWM:
-Microcontrollers (e.g., Arduino, Raspberry Pi)
+1. Microcontrollers (e.g., Arduino, Raspberry Pi)
 
 Use timers and software to output PWM from DC input
 
-PWM controller ICs (e.g., TL494, SG3525)
+2. PWM controller ICs (e.g., TL494, SG3525)
 
 Hardware-based chips used in buck converters
 
-ESC (Electronic Speed Controller)
+3. ESC (Electronic Speed Controller)
 
 In RC cars, it generates PWM for motors
 
