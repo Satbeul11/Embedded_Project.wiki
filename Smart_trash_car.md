@@ -441,6 +441,23 @@ Cooling System: Depending on their application and environment, some servo motor
 
 source : https://www.a-m-c.com/servomotor/
 
+## Mechanism
+A servomotor is a [closed-loop](https://en.wikipedia.org/wiki/Closed-loop_controller) servomechanism that uses position feedback (either linear or rotational position) to control its motion and final position. The input to its control is a signal (either analog or digital) representing the desired position of the output shaft.
+
+source : wikipedia
+
+<img width="700" height="375" alt="image" src="https://github.com/user-attachments/assets/c08797d9-b61c-4e2a-9e76-46d297cd6160" />
+
+## How does a servo motor work?
+A servo motor is an electromechanical device that produces torque and speed based on the current and voltage supplied. A servo motor operates as part of a closed-loop controller, providing torque and speed as commanded by a [servo controllers](https://www.a-m-c.com/servo-controls/) that uses a feedback device to close the loop.
+
+The feedback device provides information such as current, speed, or position to the servo controller, which adjusts the motor action depending on the commanded parameters.
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c62e22eb-81fa-4deb-ad23-0f2f5d091c56" />
+
+source : https://www.theengineeringchoice.com/what-is-servo-motor/
+
+https://www.youtube.com/watch?v=ditS0a28Sko&t=4s
 
 # Brushless motor
 
