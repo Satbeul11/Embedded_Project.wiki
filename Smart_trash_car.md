@@ -274,19 +274,60 @@ t = time(sec)
 ? how to reduce the ripple voltage?
 to protect the raspi.
 
+In [electrical engineering](https://en.wikipedia.org/wiki/Electrical_engineering), a capacitor is a device that stores [electrical energy](https://en.wikipedia.org/wiki/Electrical_energy) by accumulating [electric charges](https://en.wikipedia.org/wiki/Electric_charge) on two closely spaced surfaces that are insulated from each other. The capacitor was originally known as the condenser,[[1]](https://en.wikipedia.org/wiki/Capacitor#cite_note-duff-1) a term still encountered in a few compound names, such as the [condenser microphone](https://en.wikipedia.org/wiki/Condenser_microphone). It is a [passive](https://en.wikipedia.org/wiki/Passivity_(engineering)) [electronic component](https://en.wikipedia.org/wiki/Electronic_component) with two [terminals](https://en.wikipedia.org/wiki/Terminal_(electronics)).
 
+## resistor
+* Ohm's law
+V = I * R
+V = voltage
+I = current
+R = resist
+
+<img width="900" height="610" alt="image" src="https://github.com/user-attachments/assets/a3d92963-3c23-4692-8dca-74353eac135d" />
+
+🔄 Operation Cycle
+MOSFET ON:
+
+Power flows from input → inductor → load
+
+Inductor stores energy
+
+Capacitor charges
+
+MOSFET OFF:
+
+Inductor releases energy → through diode → load
+
+Capacitor supports load during this time
+
+Repeats rapidly (kHz speed)
+
+🔑 Output voltage ≈ Input voltage × Duty cycle
+
+## PWM controller
+🧠 What makes DC into PWM?
+A PWM controller (or microcontroller) takes steady DC voltage and creates a PWM signal using logic circuits or software.
+
+✅ Devices that generate PWM:
+Microcontrollers (e.g., Arduino, Raspberry Pi)
+
+Use timers and software to output PWM from DC input
+
+PWM controller ICs (e.g., TL494, SG3525)
+
+Hardware-based chips used in buck converters
+
+ESC (Electronic Speed Controller)
+
+In RC cars, it generates PWM for motors
+
+- AC voltage transform > transformer
+
+https://www.youtube.com/watch?v=W6NOV6b8kxs
 
 # ESC(Electric Speed Control)
 
 # Servo motor
 
 # Brushless motor
-
-# MOSFET
-
-# Transistor
-
-# Inductor
-
-# Capacitor
 
