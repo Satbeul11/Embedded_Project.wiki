@@ -186,7 +186,90 @@ I = current (A)
 
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/dcdce693-f2c0-4f95-9506-1bc204a54923" />
 
+Inductance is the tendency of an [electrical conductor](https://en.wikipedia.org/wiki/Electrical_conductor) to oppose a change in the [electric current](https://en.wikipedia.org/wiki/Electric_current) flowing through it.
 
+* Faraday's law of induction
+- magnetic field > electric current
+
+<img width="430" height="377" alt="image" src="https://github.com/user-attachments/assets/604751bc-faf9-40c9-851a-7dca0540d155" />
+
+In [electromagnetism](https://en.wikipedia.org/wiki/Electromagnetism), Faraday's law of induction describes how a changing [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field) can induce an [electric current](https://en.wikipedia.org/wiki/Electric_current) in a [circuit](https://en.wikipedia.org/wiki/Electric_circuit). This phenomenon, known as [electromagnetic induction](https://en.wikipedia.org/wiki/Electromagnetic_induction), is the fundamental operating principle of [transformers](https://en.wikipedia.org/wiki/Transformer), [inductors](https://en.wikipedia.org/wiki/Inductor), and many types of [electric motors](https://en.wikipedia.org/wiki/Electric_motor), [generators](https://en.wikipedia.org/wiki/Electrical_generator) and [solenoids](https://en.wikipedia.org/wiki/Solenoid).
+
+<img width="500" height="789" alt="image" src="https://github.com/user-attachments/assets/b973da6a-a853-4e6e-a5d7-bd8b8bbf5336" />
+
+* Lenz's law
+Lenz's law states that the direction of the [electric current](https://en.wikipedia.org/wiki/Electric_current) [induced](https://en.wikipedia.org/wiki/Electromagnetic_induction) in a [conductor](https://en.wikipedia.org/wiki/Electrical_conductor) by a changing [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field) is such that the magnetic field created by the induced current opposes changes in the initial magnetic field. It is named after physicist [Heinrich Lenz](https://en.wikipedia.org/wiki/Heinrich_Lenz), who formulated it in 1834.[[1]](https://en.wikipedia.org/wiki/Lenz%27s_law#cite_note-1)
+
+⚡ Faraday’s Law (Cause):
+Describes how voltage (EMF) is generated when magnetic field changes.
+
+Formula:
+EMF = –dΦ/dt
+(Φ = magnetic flux)
+
+It tells us: Changing magnetic field = induces voltage.
+
+🧲 Lenz’s Law (Direction):
+Describes which direction the induced voltage/current will flow.
+
+It opposes the change that caused it (like resistance).
+
+That’s why Faraday’s law has a negative sign (–) — it comes from Lenz’s Law.
+
+## Capacitor
+⚡ What is a capacitor?
+A capacitor stores electric energy as an electric field between two plates.
+
+It charges when voltage is applied.
+
+It discharges when supplying energy to the circuit.
+
+🧰 In a buck converter:
+The capacitor is placed at the output.
+
+It smooths the voltage, reducing ripple from PWM switching.
+
+It stores charge during MOSFET ON-time, and releases it during OFF-time.
+
+📉 What is ripple?
+Ripple is the small up-and-down fluctuation in output voltage.
+
+Caused by switching (PWM) and inductor energy delay.
+
+Capacitance is the ability of a circuit or component, typically a capacitor, to store electrical energy in the form of an electric charge.
+
+⚡ How does a capacitor store electric energy?
+A capacitor has two metal plates with an insulator (dielectric) between them.
+
+When voltage is applied:
+
+Electrons build up on one plate (negative).
+
+The other plate loses electrons (becomes positive).
+
+This creates an electric field between the plates.
+
+The energy is stored in that electric field.
+
+- E = 1/2 * C * V^2
+E = stored energy(joules)
+C = capacitance(farads)
+V = voltage(volts)
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/2dd2bf9b-53ca-4063-8985-b6bba94cf79a" />
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/2f7f569b-929d-4adc-b482-296fc34c8194" />
+
+- Relation between electric and energy
+
+- Formula
+
+* E = V * I * t
+
+E = energy (J)
+V = voltage(V)
+I = current(A)
+t = time(sec)
 # ESC(Electric Speed Control)
 
 # Servo motor
