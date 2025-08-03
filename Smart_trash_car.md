@@ -460,4 +460,14 @@ source : https://www.theengineeringchoice.com/what-is-servo-motor/
 https://www.youtube.com/watch?v=ditS0a28Sko&t=4s
 
 # Brushless motor
+A brushless DC electric motor (BLDC), also known as an electronically commutated motor, is a [synchronous motor](https://en.wikipedia.org/wiki/Synchronous_motor) using a [direct current](https://en.wikipedia.org/wiki/Direct_current) (DC) [electric](https://en.wikipedia.org/wiki/Electric) power supply. It uses an electronic [controller](https://en.wikipedia.org/wiki/Control_system) to switch DC currents to the motor [windings](https://en.wikipedia.org/wiki/Windings), producing magnetic fields that effectively rotate in space and which the permanent magnet rotor follows. The controller adjusts the phase and amplitude of the current pulses that control the [speed](https://en.wikipedia.org/wiki/Speed) and [torque](https://en.wikipedia.org/wiki/Torque) of the motor. It is an improvement on the mechanical [commutator](https://en.wikipedia.org/wiki/Commutator_(electric)) (brushes) used in many conventional electric motors.
+
+source : wikipedia
+
+These motors provide a higher output power density, torque, and rotational speed capabilities compared to brushed motors
+
+---
+https://www.renesas.com/en/support/engineer-school/brushless-dc-motor-01-overview?srsltid=AfmBOoq345Kjg20ioYRKLMYvd5zFhdRAvddkiuEek9IMgplGKTBryxLQ
+
+<img width="420" height="380" alt="image" src="https://github.com/user-attachments/assets/28c748d7-85b6-4cba-b688-2dc346ef4a96" />
 
