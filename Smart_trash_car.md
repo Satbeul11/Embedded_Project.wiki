@@ -270,6 +270,12 @@ E = energy (J)
 V = voltage(V)
 I = current(A)
 t = time(sec)
+
+? how to reduce the ripple voltage?
+to protect the raspi.
+
+
+
 # ESC(Electric Speed Control)
 
 # Servo motor
