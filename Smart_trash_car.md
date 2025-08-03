@@ -325,6 +325,8 @@ In RC cars, it generates PWM for motors
 
 https://www.youtube.com/watch?v=W6NOV6b8kxs
 
+
+
 # ESC(Electric Speed Control)
 
 # Servo motor
