@@ -27,6 +27,8 @@ In a buck converter, it acts like a high-speed switch that turns on and off very
 - BJT(Bipolar Junction Transistor) : Current-based
 - MOSFET(Metal-Oxide-Semiconductor) : Voltage-based(most common in buck converter)
 
+https://www.youtube.com/watch?v=rkbjHNEKcRw
+
 🔹 3. Structure of a MOSFET:
 Gate (G) – Control terminal. When voltage is applied here, the switch turns ON.
 
@@ -325,11 +327,120 @@ In RC cars, it generates PWM for motors
 
 https://www.youtube.com/watch?v=W6NOV6b8kxs
 
+# ESC(Electric Speed Controller)
+<img width="1920" height="730" alt="image" src="https://github.com/user-attachments/assets/177f197b-d159-4a94-8eb1-a6b27067fc50" />
+
+The electronic speed controller (ESC) is an essential part of an electric propulsion system’s hardware. It acts like the brain of the system by telling the motor how fast to go based on data signals it receives from the flight controller.
+
+For smaller applications like drones and RC vehicles, this controller has the name ‘ESC’, whereas for larger manufacturing applications it may be called an electronic control unit, inverter, or motor controller.
+
+## How Does an ESC Work
+The role of the ESC is to act as the regulating middleman between the battery and the electric motor. It controls the rotation of the motor by delivering timed electric signals that are translated into changes in speed. It uses the direct current from the battery coupled with a switch system to achieve an alternating three-phase current that is sent to the motor.
+
+There are several signal delivery protocols that are used to convey throttle information from the remote controller to the ESC. Each protocol has a slightly different performance, the most common ones being PWM, Oneshot, Multishot and Dshot. 
+
+## Three-phase current
+Three-phase electric power (abbreviated 3ϕ[[1]](https://en.wikipedia.org/wiki/Three-phase_electric_power#cite_note-1)) is a common type of [alternating current](https://en.wikipedia.org/wiki/Alternating_current) (AC) used in [electricity generation](https://en.wikipedia.org/wiki/Electricity_generation), [transmission](https://en.wikipedia.org/wiki/Electric_power_transmission), and [distribution](https://en.wikipedia.org/wiki/Electric_power_distribution).[[2]](https://en.wikipedia.org/wiki/Three-phase_electric_power#cite_note-2) It is a type of [polyphase system](https://en.wikipedia.org/wiki/Polyphase_system) employing three wires (or four including an optional neutral return wire) and is the most common method used by [electrical grids](https://en.wikipedia.org/wiki/Electrical_grid) worldwide to transfer power.
+
+Three-phase electrical power was developed in the 1880s by several people. In three-phase power, the voltage on each wire is 120 degrees [phase shifted](https://en.wikipedia.org/wiki/Phase_shift) relative to each of the other wires. Because it is an AC system, it allows the voltages to be easily stepped up using [transformers](https://en.wikipedia.org/wiki/Transformer) to high voltage for transmission and back down for distribution, giving high efficiency.
+
+* Electric conductor
+In [physics](https://en.wikipedia.org/wiki/Physics) and [electrical engineering](https://en.wikipedia.org/wiki/Electrical_engineering), a conductor is an object or type of [material](https://en.wikipedia.org/wiki/Material) that allows the flow of [charge](https://en.wikipedia.org/wiki/Electric_charge) ([electric current](https://en.wikipedia.org/wiki/Electric_current)) in one or more directions.
+
+One key difference between single-phase vs. three-phase is that a three-phase power supply better accommodates higher loads. Single-phase power supplies are most commonly used when typical loads are lighting or heating, rather than large electric motors.
+
+### Single-phase vs. three-phase power
+One other important difference between 3-phase power vs. single phase power is the consistency of the delivery of power. Because of the peaks and dips in voltage, a single-phase power supply simply does not offer the same consistency as a three-phase power supply. A three-phase power supply delivers power at a steady, constant rate.
+
+Comparing single-phase vs. three-phase power, three-phase power supplies are more efficient. A three-phase power supply can transmit three times as much power as a single-phase power supply, while only needing one additional wire (that is, three wires instead of two). Thus, three-phase power supplies, whether they have three wires or four, use less conductor material to transmit a set amount of electrical power than do single-phase power supplies.
+
+source : wikipedia & Fluke
+
+https://www.youtube.com/watch?v=c9gm_NL7KyE
+
+## ESC Components
+Within the ESC there are a number of important components, including the microcontroller, gate driver and MOSFETs (figure 3), as well as the battery eliminator circuit and device manager adapter in some cases.
+
+<img width="2029" height="663" alt="image" src="https://github.com/user-attachments/assets/ae45fcf3-06e6-4962-9a5e-d81e148dc5ca" />
+
+## Microcontroller (MCU)
+The microcontroller plays three key roles in the ESC’s operation: 1) housing the firmware that interprets the signal from the controller and feeds it in a control loop, 2) keeping track of the motor’s position in order to ensure smooth acceleration, 3) sending pulses to the gate driver to achieve the desired command
+
+## Gate driver
+The gate driver’s job is to act as the middleman between the controller and the gate of the MOSFETs. Upon receiving a low-voltage signal from the microcontroller, the gate driver amplifies the signal and delivers a high-voltage signal to the MOSFETs. The driver has lower resistance than the microcontroller so can deliver higher current, which also amplifies the speed of the signal. This allows for faster switching and lower heat production. Some ESCs have insulation optical chips between the low voltage microcontroller and the high voltage transistors. Manufacturers may call those ESCs Opto-ESCs.
+
+## MOSFET
+The Metal Oxide Semiconductor Field Effect Transistors or MOSFETs are the switches that strategically deliver power to the motor. The ESC has six of these transistors and each wire from the motor is connected to two of them. The MOSFETs receive signals from the microcontroller then deliver power to the motor so that each of its coils is in one of three phases: high voltage, low voltage, or off/ grounded
+
+## Battery Eliminator Circuit(BEC)
+ESCs often have a built-in battery eliminator circuit (BEC), which doesn't eliminate the need for a battery, but acts as a voltage regulator to eliminate the need for a separate battery for on-board electronics. The power going through the BEC is dropped to a lower voltage, usually 5 V, which safely powers the throttle receiver and any other devices on board (figure 5).
+
+<img width="2538" height="722" alt="image" src="https://github.com/user-attachments/assets/fc588cce-69b1-4c45-bca8-36bfa7074323" />
+
+## ESC Protocols
+The ESC protocol is essentially the language that the flight controllers use to communicate with the ESC. They use unique signal patterns as a way of conveying throttle information while varying the speed of the signal to vary the motor’s rotation speed.
+
+## Common ESC Protocols
+Prior to 2015, PWM was the only ESC protocol commercially used by small UAVs. Since then, several new protocols have been created and it is common for hardware developed after 2017 to support all or most of them.
+
+The most commonly used protocols include Oneshot125, Oneshot42, Multishot, and Dshot300, Dshot600 and Dshot1200. The Oneshot and Multishot protocols use analog signals like PWM, whereas Dshot (Digital shot) uses a digital signal.
+
+Analog protocols require calibration to ensure that the oscillators (clocks) in the flight controller and ESC are synced, while digital protocols do not require this step. Without this calibration, your drone might not respond as expected due to the ESC misinterpreting the length of signals. 
+
+## DShot
+Dshot1200 is the fastest protocol, delivering 1,200,000 bits of data per second. Dshot1200 has a fixed signal length of just 13 μs, which is almost twice as fast as Multishot, the next fastest protocol, with a 25 μs signal length (figure 8). While Dshot1200 is impressively fast, some say the difference between Dshot600 and Dshot1200 is negligible in practice.
 
 
-# ESC(Electric Speed Control)
+<img width="2393" height="911" alt="image" src="https://github.com/user-attachments/assets/88ee8b76-cb77-4613-a1ea-02e99cbfca34" />
+
+
+## ESC for Brushless Motors
+As we’ve learned, the role of the ESC is to deliver power from the battery to the motor in a controlled manner. If you input 50% throttle on the controller, the ESC will deliver 50% ‘power’ to the motor. What is ‘power’ depends on the firmware used. Some will use the average voltage sent to the motor, others use the speed target, and some use a mix of both.
+
+On one end, the ESC has two wires to connect to the battery, a red (positive) wire and a black (negative) wire (figure 11). On the other end are three wires that connect the ESC to the brushless motor. If the motor spins in the wrong direction after connecting it to the ESC, switching any two of the wires will make it spin in the right direction. The final extension connects to the throttle receiver, which is powered by the BEC.
+
+source : https://www.tytorobotics.com/blogs/articles/what-is-an-esc-how-does-an-esc-work?srsltid=AfmBOopmXotDepY3l4p_1bW1xUEO-uDFPdci1e3EAz36Xb1_CVbeFPJK
+
+<img width="831" height="405" alt="image" src="https://github.com/user-attachments/assets/78232656-f6cc-4125-bff2-8b438aa6d123" />
 
 # Servo motor
+A servo motor (servomotor) is a highly specialized motor designed for precise control of rotary or linear motion. It’s a rotational or translational motor that employs a feedback mechanism to ensure exact positioning, typically using a control signal that dictates the motor’s movement to a desired position. This mechanism allows for precise control of various components, making servo motors crucial in applications where precise positioning and smooth motion are required.
+
+## How Does a Servo Motor Work?
+At the heart of every servo motor lies its ability to precisely control the position of its output shaft. This is accomplished through a sophisticated interaction between several key components the servo motor consists of:
+
+Control Signal: This is the starting point of the servo motor’s operation. It is an electric signal sent by the controller, specifying the desired position or movement. The signal is typically a variable-width pulse, known as pulse width modulation (PWM), which encodes the target position.
+
+Motor and Gear Mechanism: Once the control signal is received, the servo motor’s internal circuitry powers the motor to move towards the desired position. The motor is often connected to a gearbox to increase torque and control the output shaft’s precise movement and speed.
+
+Feedback System: Integral to the servo’s accuracy is its feedback system, which continually monitors the current position of the motor’s output shaft. This is typically done using sensors like potentiometers or encoders.
+
+Error Correction: The real magic happens in the servo’s controller circuit. It continuously compares the feedback signal from the motor’s current position to the setpoint (the desired position from the control signal). If there is a discrepancy (an error signal), the controller adjusts the power output to the motor, correcting the position until the feedback matches the setpoint.
+
+## What Are the Core Components of a Servo Motor?
+Servo motors are made up of several key components, each crucial for the motor’s precise operation. Understanding these components provides insight into how servo motors deliver exceptional performance in automation and control applications.
+
+Motor (AC or DC): This is the primary source of mechanical power in the servo system. Whether AC or DC, the type of motor affects the motor’s application, with AC typically used for higher speed and power applications and DC favored for finer control. It determines the motor’s suitability for either high-power or precision-control applications.
+
+Control Circuit: Often considered the brain of the servo motor, this component processes incoming signals from the controller and outputs commands to the motor. It determines the position, speed, and torque based on the received inputs. Plus, it ensures that the motor operates exactly as directed by the input signals.
+Potentiometer: Found mainly in simpler or smaller servo systems, this sensor provides basic feedback on the position of the motor shaft, helping maintain control accuracy.
+
+Motor Shaft: This is the rotating component that transmits mechanical power from the motor to the application. It is directly linked to the output, performing the desired actions.
+
+Servo Drive: The [servo drive](https://www.a-m-c.com/servo-drive-basics/) acts as the intermediary between the motor and the control system. It receives control signals and supplies the motor with the necessary power to achieve the desired movement, adjusting the voltage and current as needed based on feedback.
+
+Drive Gears: These are crucial for amplifying the torque output by the motor, thereby allowing precise movements. The gears are connected to the motor shaft and help in adjusting the mechanical advantage according to the requirements.
+Servo Amplifier: This component boosts the signals from the control circuit, ensuring that they are strong enough to drive the motor effectively.
+
+Encoder: Encoders are advanced feedback devices that provide detailed information about the motor shaft’s position or speed to the control circuit. They can be either incremental, offering relative position data, or absolute, providing specific positional information at any time.
+
+Resolver: Similar to encoders but more robust, resolvers are used to provide position feedback in environments where precision and durability are required, such as in high-temperature or high-vibration settings.
+
+Power Supply: Servo motors require a dedicated power supply to provide the electrical energy necessary for operation. The specifications of this supply depend on whether it’s an AC or DC servo motor.
+Cooling System: Depending on their application and environment, some servo motors include cooling systems to prevent overheating, which can affect performance and longevity.
+
+source : https://www.a-m-c.com/servomotor/
+
 
 # Brushless motor
 
