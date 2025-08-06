@@ -40,6 +40,7 @@ h (Unit: W/m²·°C)
 It describes how easily heat escapes from a surface (like a wire) to its surroundings (air, water, etc.)
 
 💡 Meaning:
+
 Higher h = surface cools faster
 
 Lower h = heat stays longer → hotter surface
