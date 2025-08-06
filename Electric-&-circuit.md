@@ -20,3 +20,27 @@ Q = mcΔT
 
 - A : area
 - R : resistance
+
+# Wire resistance formula
+R = ρ x L / A
+
+- ρ : [ohm x m] resistivity of material(like copper, iron..)
+- A : [m^2] cross-sectional area of the wire
+- L : [m] length of the wire
+
+# Temperature rise of the wire
+ΔT = P / (h x A_s)
+​
+- P : [W] power of watts
+- h : heat transfer coefficient
+- A_s : [m^2] surface area of the wire
+
+✅ Heat Transfer Coefficient 
+h (Unit: W/m²·°C)
+It describes how easily heat escapes from a surface (like a wire) to its surroundings (air, water, etc.)
+
+💡 Meaning:
+Higher h = surface cools faster
+
+Lower h = heat stays longer → hotter surface
+
