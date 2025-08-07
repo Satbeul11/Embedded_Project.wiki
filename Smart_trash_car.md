@@ -471,3 +471,5 @@ https://www.renesas.com/en/support/engineer-school/brushless-dc-motor-01-overvie
 
 <img width="420" height="380" alt="image" src="https://github.com/user-attachments/assets/28c748d7-85b6-4cba-b688-2dc346ef4a96" />
 
+# AWG(American wire gauge)
+American Wire Gauge (AWG) is a [logarithmic](https://en.wikipedia.org/wiki/Logarithm) [stepped](https://en.wikipedia.org/wiki/Step_function) [standardized](https://en.wikipedia.org/wiki/Standardization) [wire gauge](https://en.wikipedia.org/wiki/Wire_gauge) system used since 1857, predominantly in [North America](https://en.wikipedia.org/wiki/North_America), for the diameters of round, solid, nonferrous, [electrically conducting](https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity) [wire](https://en.wikipedia.org/wiki/Electrical_wiring). Dimensions of the wires are given in [ASTM](https://en.wikipedia.org/wiki/ASTM_International) standard B 258.[[1]](https://en.wikipedia.org/wiki/American_wire_gauge#cite_note-astmb258-1) The cross-sectional area of each gauge is an important factor for determining its [current-carrying capacity](https://en.wikipedia.org/wiki/Ampacity).
